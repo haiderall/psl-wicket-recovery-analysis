@@ -1,0 +1,547 @@
+match_id,season,wicket_ball,player_dismissed,rrr_gap,wickets_in_hand,legal_balls_remaining,immediate_runs,expected_immediate_runs,immediate_recovery_gap,immediate_additional_wickets,chase_result,pattern_id,batting_pattern,chase_win
+1354924,2023,12.20,"Shan Masood",-1.80,9,46,15,16.62,-1.62,0,loss,2,"Consolidation, no additional dismissals",0
+1354924,2023,15.50,"Mohammad Rizwan",-2.02,8,26,14,19.94,-5.94,0,loss,2,"Consolidation, no additional dismissals",0
+1354925,2023,0.20,"Sharjeel Khan",-7.12,9,118,25,17.28,7.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354925,2023,3.10,"MS Wade",0.88,8,101,10,17.28,-7.28,0,loss,2,"Consolidation, no additional dismissals",0
+1354925,2023,5.20,"Qasim Akram",-2.39,7,88,7,17.28,-10.28,1,loss,4,"Below expectation, additional dismissals",0
+1354925,2023,6.10,"Haider Ali",-3.67,6,83,16,15.42,0.58,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354926,2023,1.10,"Shan Masood",-3.16,9,113,12,17.28,-5.28,0,win,2,"Consolidation, no additional dismissals",1
+1354927,2023,1.30,"Hassan Nawaz",-3.64,9,111,7,17.28,-10.28,0,win,2,"Consolidation, no additional dismissals",1
+1354927,2023,4.10,"PR Stirling",-4.62,8,95,24,17.28,6.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1354927,2023,9.20,"HE van der Dussen",-0.24,7,64,24,16.62,7.38,0,win,3,"Scoring maintained, no additional dismissals",1
+1354927,2023,14.40,"C Munro",2.14,6,32,18,19.06,-1.06,1,win,4,"Below expectation, additional dismissals",1
+1354927,2023,15.60,"Azam Khan",3.69,5,24,20,19.06,0.94,1,win,1,"Scoring maintained, additional dismissals",1
+1354928,2023,4.10,"Babar Azam",-0.90,9,95,26,17.28,8.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354928,2023,8.40,"Mohammad Haris",-0.35,8,69,9,16.62,-7.62,1,loss,4,"Below expectation, additional dismissals",0
+1354928,2023,10.10,"T Kohler-Cadmore",-2.46,7,59,14,16.62,-2.62,0,loss,2,"Consolidation, no additional dismissals",0
+1354928,2023,13.40,"R Powell",-3.28,6,38,10,15.42,-5.42,3,loss,4,"Below expectation, additional dismissals",0
+1354928,2023,14.30,"PBB Rajapaksa",-5.01,5,33,11,19.06,-8.06,3,loss,4,"Below expectation, additional dismissals",0
+1354928,2023,14.50,"Saim Ayub",-5.87,4,31,11,19.06,-8.06,2,loss,4,"Below expectation, additional dismissals",0
+1354928,2023,15.10,"Wahab Riaz",-6.82,3,29,11,16.16,-5.16,1,loss,4,"Below expectation, additional dismissals",0
+1354928,2023,16.10,"Khurram Shahzad",-9.22,2,23,11,16.16,-5.16,1,loss,4,"Below expectation, additional dismissals",0
+1354929,2023,1.50,"Sharjeel Khan",-2.67,9,110,24,17.28,6.72,1,loss,1,"Scoring maintained, additional dismissals",0
+1354929,2023,2.80,"Haider Ali",-0.14,8,102,14,17.28,-3.28,1,loss,4,"Below expectation, additional dismissals",0
+1354929,2023,4.20,"JM Vince",-0.47,7,94,10,17.28,-7.28,0,loss,2,"Consolidation, no additional dismissals",0
+1354929,2023,10.20,"MS Wade",-3.47,6,58,13,15.42,-2.42,1,loss,4,"Below expectation, additional dismissals",0
+1354929,2023,10.60,"Imad Wasim",-3.42,5,54,11,15.42,-4.42,0,loss,2,"Consolidation, no additional dismissals",0
+1354930,2023,1.60,"PR Stirling",-5.61,9,108,23,17.28,5.72,1,loss,1,"Scoring maintained, additional dismissals",0
+1354930,2023,3.60,"Hassan Nawaz",-1.94,8,96,23,17.28,5.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354930,2023,10.20,"C Munro",-2.14,7,58,8,16.62,-8.62,1,loss,4,"Below expectation, additional dismissals",0
+1354930,2023,10.60,"Shadab Khan",-3.04,6,54,15,15.42,-0.42,0,loss,2,"Consolidation, no additional dismissals",0
+1354930,2023,14.20,"Azam Khan",-6.13,5,34,19,19.06,-0.06,1,loss,4,"Below expectation, additional dismissals",0
+1354931,2023,4.20,"Fakhar Zaman",-0.09,9,94,8,17.28,-9.28,1,loss,4,"Below expectation, additional dismissals",0
+1354931,2023,5.30,"SD Hope",-1.54,8,87,8,17.28,-9.28,0,loss,2,"Consolidation, no additional dismissals",0
+1354931,2023,12.20,"Mirza Baig",-6.07,7,46,7,16.62,-9.62,2,loss,4,"Below expectation, additional dismissals",0
+1354931,2023,12.40,"Kamran Ghulam",-6.63,6,44,8,15.42,-7.42,1,loss,4,"Below expectation, additional dismissals",0
+1354931,2023,13.50,"Hussain Talat",-8.83,5,37,15,15.42,-0.42,0,loss,2,"Consolidation, no additional dismissals",0
+1354932,2023,2.10,"Mohammad Haris",6.31,9,107,18,17.28,0.72,1,win,1,"Scoring maintained, additional dismissals",1
+1354932,2023,2.20,"Saim Ayub",5.30,8,106,18,17.28,0.72,1,win,1,"Scoring maintained, additional dismissals",1
+1354932,2023,4.20,"T Kohler-Cadmore",3.96,7,94,7,17.28,-10.28,0,win,2,"Consolidation, no additional dismissals",1
+1354932,2023,7.20,"Babar Azam",2.19,6,76,23,15.42,7.58,0,win,3,"Scoring maintained, no additional dismissals",1
+1354932,2023,12.20,"R Powell",3.68,5,46,13,15.42,-2.42,0,win,2,"Consolidation, no additional dismissals",1
+1354932,2023,14.50,"JDS Neesham",4.97,4,31,2,19.06,-17.06,0,win,2,"Consolidation, no additional dismissals",1
+1354933,2023,0.40,"Abdul Bangalzai",-2.53,9,116,8,17.28,-9.28,0,loss,2,"Consolidation, no additional dismissals",0
+1354933,2023,6.40,"MJ Guptill",-3.23,8,80,15,16.62,-1.62,0,loss,2,"Consolidation, no additional dismissals",0
+1354933,2023,9.10,"JJ Roy",-4.67,7,65,18,16.62,1.38,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354933,2023,12.40,"Iftikhar Ahmed",-7.11,6,44,9,15.42,-6.42,2,loss,4,"Below expectation, additional dismissals",0
+1354933,2023,13.70,"Mohammad Nawaz",-9.60,5,36,10,15.42,-5.42,1,loss,4,"Below expectation, additional dismissals",0
+1354933,2023,14.30,"Mohammad Hafeez",-10.85,4,33,10,19.06,-9.06,0,loss,2,"Consolidation, no additional dismissals",0
+1354933,2023,16.60,"OF Smith",-22.41,3,18,18,16.16,1.84,1,loss,1,"Scoring maintained, additional dismissals",0
+1354934,2023,6.10,"MS Wade",2.64,9,83,20,16.62,3.38,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354934,2023,9.50,"JM Vince",1.63,8,61,8,16.62,-8.62,0,loss,2,"Consolidation, no additional dismissals",0
+1354934,2023,11.70,"Haider Ali",-1.08,7,48,18,16.62,1.38,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354934,2023,16.50,"Shoaib Malik",-6.68,6,19,24,19.06,4.94,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354935,2023,2.40,"C Munro",4.36,9,104,28,17.28,10.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1354935,2023,8.20,"Rahmanullah Gurbaz",6.70,8,70,15,16.62,-1.62,1,win,4,"Below expectation, additional dismissals",1
+1354935,2023,10.10,"Shadab Khan",6.44,7,59,22,16.62,5.38,0,win,3,"Scoring maintained, no additional dismissals",1
+1354936,2023,0.50,"MJ Guptill",-5.27,9,115,17,17.28,-0.28,1,loss,4,"Below expectation, additional dismissals",0
+1354936,2023,1.50,"JJ Roy",-7.96,8,109,23,17.28,5.72,1,loss,1,"Scoring maintained, additional dismissals",0
+1354936,2023,3.10,"WCF Smeed",-3.37,7,101,22,17.28,4.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354936,2023,10.40,"Mohammad Hafeez",-4.59,6,56,15,15.42,-0.42,0,loss,2,"Consolidation, no additional dismissals",0
+1354936,2023,15.10,"Sarfraz Ahmed",-11.08,5,29,20,19.06,0.94,2,loss,1,"Scoring maintained, additional dismissals",0
+1354936,2023,15.50,"Mohammad Nawaz",-13.33,4,25,25,19.06,5.94,1,loss,1,"Scoring maintained, additional dismissals",0
+1354936,2023,16.70,"OF Smith",-16.80,3,18,12,16.16,-4.16,2,loss,4,"Below expectation, additional dismissals",0
+1354937,2023,4.60,"Shan Masood",-0.27,9,90,20,17.28,2.72,1,loss,1,"Scoring maintained, additional dismissals",0
+1354937,2023,6.50,"RR Rossouw",-0.09,8,79,10,16.62,-6.62,0,loss,2,"Consolidation, no additional dismissals",0
+1354937,2023,9.10,"DA Miller",-1.81,7,65,5,16.62,-11.62,1,loss,4,"Below expectation, additional dismissals",0
+1354937,2023,10.10,"Mohammad Rizwan",-3.08,6,59,7,15.42,-8.42,1,loss,4,"Below expectation, additional dismissals",0
+1354937,2023,11.60,"Khushdil Shah",-5.17,5,48,19,15.42,3.58,1,loss,1,"Scoring maintained, additional dismissals",0
+1354937,2023,13.20,"Usama Mir",-5.40,4,40,13,15.42,-2.42,2,loss,4,"Below expectation, additional dismissals",0
+1354937,2023,14.10,"CR Brathwaite",-5.80,3,35,6,16.16,-10.16,2,loss,4,"Below expectation, additional dismissals",0
+1354938,2023,0.20,"Mohammad Haris",-12.31,9,118,22,17.28,4.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354938,2023,2.60,"Babar Azam",-2.59,8,103,24,17.28,6.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354938,2023,10.10,"T Kohler-Cadmore",-0.81,7,59,14,16.62,-2.62,1,loss,4,"Below expectation, additional dismissals",0
+1354938,2023,11.10,"Saim Ayub",-1.65,6,53,11,15.42,-4.42,0,loss,2,"Consolidation, no additional dismissals",0
+1354938,2023,15.20,"PBB Rajapaksa",-5.46,5,28,17,19.06,-2.06,2,loss,4,"Below expectation, additional dismissals",0
+1354938,2023,15.50,"R Powell",-6.24,4,25,17,19.06,-2.06,1,loss,4,"Below expectation, additional dismissals",0
+1354938,2023,16.30,"Wahab Riaz",-8.23,3,22,20,16.16,3.84,1,loss,1,"Scoring maintained, additional dismissals",0
+1354939,2023,3.70,"Rahmanullah Gurbaz",0.25,9,96,15,17.28,-2.28,1,loss,4,"Below expectation, additional dismissals",0
+1354939,2023,5.20,"C Munro",0.11,8,88,7,17.28,-10.28,1,loss,4,"Below expectation, additional dismissals",0
+1354939,2023,6.50,"HE van der Dussen",-1.80,7,80,9,16.62,-7.62,1,loss,4,"Below expectation, additional dismissals",0
+1354939,2023,7.50,"Shadab Khan",-3.30,6,73,14,15.42,-1.42,2,loss,4,"Below expectation, additional dismissals",0
+1354939,2023,8.50,"Asif Ali",-4.21,5,67,13,15.42,-2.42,2,loss,4,"Below expectation, additional dismissals",0
+1354939,2023,9.10,"Azam Khan",-4.86,4,65,15,15.42,-0.42,1,loss,4,"Below expectation, additional dismissals",0
+1354939,2023,10.50,"TK Curran",-5.61,3,55,8,11.54,-3.54,0,loss,2,"Consolidation, no additional dismissals",0
+1354940,2023,4.30,"AM Rossington",-1.30,9,93,20,17.28,2.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354940,2023,6.70,"Tayyab Tahir",-0.72,8,78,11,16.62,-5.62,0,loss,2,"Consolidation, no additional dismissals",0
+1354940,2023,9.40,"Irfan Khan",-3.35,7,62,16,16.62,-0.62,2,loss,4,"Below expectation, additional dismissals",0
+1354940,2023,10.20,"Shoaib Malik",-3.93,6,59,21,15.42,5.58,1,loss,1,"Scoring maintained, additional dismissals",0
+1354940,2023,11.40,"MS Wade",-4.22,5,50,16,15.42,0.58,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354940,2023,14.10,"BCJ Cutting",-6.83,4,35,15,19.06,-4.06,2,loss,4,"Below expectation, additional dismissals",0
+1354940,2023,15.20,"Aamer Yamin",-8.33,3,28,19,16.16,2.84,1,loss,1,"Scoring maintained, additional dismissals",0
+1354940,2023,15.30,"T Shamsi",-9.02,2,27,23,16.16,6.84,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354941,2023,5.60,"Yasir Khan",1.97,9,84,3,17.28,-14.28,1,loss,4,"Below expectation, additional dismissals",0
+1354941,2023,6.60,"WCF Smeed",0.63,8,78,3,16.62,-13.62,0,loss,2,"Consolidation, no additional dismissals",0
+1354941,2023,9.30,"Mohammad Hafeez",-2.36,7,63,12,16.62,-4.62,1,loss,4,"Below expectation, additional dismissals",0
+1354941,2023,10.50,"Iftikhar Ahmed",-3.36,6,55,15,15.42,-0.42,0,loss,2,"Consolidation, no additional dismissals",0
+1354941,2023,13.10,"MJ Guptill",-4.02,5,41,18,15.42,2.58,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354941,2023,16.20,"OF Smith",-5.57,4,22,12,19.06,-7.06,0,loss,2,"Consolidation, no additional dismissals",0
+1354942,2023,0.60,"C Munro",2.00,9,114,21,17.28,3.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1354942,2023,5.60,"AD Hales",0.33,8,84,10,17.28,-7.28,1,win,4,"Below expectation, additional dismissals",1
+1354942,2023,7.20,"HE van der Dussen",-1.09,7,76,9,16.62,-7.62,0,win,2,"Consolidation, no additional dismissals",1
+1354943,2023,6.50,"Shan Masood",-2.47,9,81,13,16.62,-3.62,0,loss,2,"Consolidation, no additional dismissals",0
+1354943,2023,9.10,"Mohammad Rizwan",-3.82,8,65,15,16.62,-1.62,2,loss,4,"Below expectation, additional dismissals",0
+1354943,2023,10.10,"Usama Mir",-3.60,7,59,13,16.62,-3.62,1,loss,4,"Below expectation, additional dismissals",0
+1354943,2023,10.40,"DA Miller",-4.12,6,56,12,15.42,-3.42,1,loss,4,"Below expectation, additional dismissals",0
+1354943,2023,12.20,"RR Rossouw",-5.21,5,46,15,15.42,-0.42,0,loss,2,"Consolidation, no additional dismissals",0
+1354943,2023,15.20,"Khushdil Shah",-9.16,4,28,14,19.06,-5.06,0,loss,2,"Consolidation, no additional dismissals",0
+1354944,2023,0.20,"Rahmanullah Gurbaz",-9.15,9,118,25,17.28,7.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1354944,2023,4.30,"AD Hales",3.30,8,93,37,17.28,19.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1354944,2023,6.60,"Shadab Khan",7.25,7,78,6,16.62,-10.62,2,win,4,"Below expectation, additional dismissals",1
+1354944,2023,7.10,"C Munro",6.85,6,77,7,15.42,-8.42,1,win,4,"Below expectation, additional dismissals",1
+1354944,2023,8.60,"Mubasir Khan",4.24,5,66,9,15.42,-6.42,0,win,2,"Consolidation, no additional dismissals",1
+1354944,2023,11.10,"Asif Ali",2.13,4,53,10,15.42,-5.42,0,win,2,"Consolidation, no additional dismissals",1
+1354945,2023,1.40,"Omair Yousuf",0.16,9,110,12,17.28,-5.28,0,win,2,"Consolidation, no additional dismissals",1
+1354945,2023,4.60,"Mohammad Nawaz",-1.13,8,90,11,17.28,-6.28,1,win,4,"Below expectation, additional dismissals",1
+1354945,2023,6.70,"Iftikhar Ahmed",-2.14,7,78,10,16.62,-6.62,1,win,4,"Below expectation, additional dismissals",1
+1354945,2023,8.10,"Najibullah Zadran",-3.60,6,71,15,15.42,-0.42,1,win,4,"Below expectation, additional dismissals",1
+1354945,2023,9.50,"Umar Akmal",-3.62,5,61,16,15.42,0.58,0,win,3,"Scoring maintained, no additional dismissals",1
+1354946,2023,0.70,"Shawaiz Irfan",-9.89,9,114,10,17.28,-7.28,0,loss,2,"Consolidation, no additional dismissals",0
+1354946,2023,4.20,"Fakhar Zaman",-7.68,8,94,5,17.28,-12.28,2,loss,4,"Below expectation, additional dismissals",0
+1354946,2023,4.30,"SW Billings",-7.97,7,93,6,17.28,-11.28,1,loss,4,"Below expectation, additional dismissals",0
+1354946,2023,5.40,"Abdullah Shafique",-9.34,6,86,8,11.08,-3.08,0,loss,2,"Consolidation, no additional dismissals",0
+1354946,2023,16.30,"Shaheen Shah Afridi",-12.68,5,21,31,19.06,11.94,2,loss,1,"Scoring maintained, additional dismissals",0
+1354947,2023,2.30,"AD Hales",-4.00,9,105,15,17.28,-2.28,1,win,4,"Below expectation, additional dismissals",1
+1354947,2023,4.20,"Rahmanullah Gurbaz",-3.73,8,94,28,17.28,10.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1354947,2023,9.20,"C Munro",-1.03,7,64,9,16.62,-7.62,1,win,4,"Below expectation, additional dismissals",1
+1354947,2023,11.10,"Azam Khan",-3.24,6,53,20,15.42,4.58,0,win,3,"Scoring maintained, no additional dismissals",1
+1354947,2023,14.40,"Shadab Khan",-3.34,5,32,21,19.06,1.94,1,win,1,"Scoring maintained, additional dismissals",1
+1354947,2023,15.60,"Asif Ali",-4.57,4,25,27,19.06,7.94,1,win,1,"Scoring maintained, additional dismissals",1
+1354947,2023,16.70,"Mubasir Khan",-5.39,3,19,28,16.16,11.84,1,win,1,"Scoring maintained, additional dismissals",1
+1354948,2023,2.50,"MJ Guptill",2.82,9,103,26,17.28,8.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1354948,2023,11.70,"WCF Smeed",1.13,8,48,18,16.62,1.38,0,win,3,"Scoring maintained, no additional dismissals",1
+1354949,2023,3.60,"Rahmanullah Gurbaz",-3.71,9,97,18,17.28,0.72,1,loss,1,"Scoring maintained, additional dismissals",0
+1354949,2023,5.10,"C Munro",-3.82,8,89,16,17.28,-1.28,1,loss,4,"Below expectation, additional dismissals",0
+1354949,2023,6.50,"Shadab Khan",-4.13,7,79,9,16.62,-7.62,2,loss,4,"Below expectation, additional dismissals",0
+1354949,2023,7.60,"AD Hales",-5.79,6,72,12,15.42,-3.42,1,loss,4,"Below expectation, additional dismissals",0
+1354949,2023,8.40,"Mubasir Khan",-5.83,5,69,9,15.42,-6.42,1,loss,4,"Below expectation, additional dismissals",0
+1354949,2023,10.30,"Faheem Ashraf",-8.46,4,57,17,15.42,1.58,1,loss,1,"Scoring maintained, additional dismissals",0
+1354949,2023,12.10,"Asif Ali",-9.47,3,47,8,11.54,-3.54,1,loss,4,"Below expectation, additional dismissals",0
+1354950,2023,1.20,"Mohammad Rizwan",-6.59,9,112,25,17.28,7.72,1,win,1,"Scoring maintained, additional dismissals",1
+1354950,2023,2.30,"Shan Masood",-1.09,8,105,18,17.28,0.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1354950,2023,9.40,"KA Pollard",1.91,7,62,20,16.62,3.38,1,win,1,"Scoring maintained, additional dismissals",1
+1354950,2023,11.30,"TH David",1.69,6,51,15,15.42,-0.42,0,win,2,"Consolidation, no additional dismissals",1
+1354950,2023,16.20,"Khushdil Shah",2.52,5,22,21,19.06,1.94,0,win,3,"Scoring maintained, no additional dismissals",1
+1354951,2023,1.40,"JJ Roy",-5.18,9,110,33,17.28,15.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354951,2023,4.30,"MJ Guptill",0.23,8,93,16,17.28,-1.28,1,loss,4,"Below expectation, additional dismissals",0
+1354951,2023,5.20,"Mohammad Hafeez",0.01,7,89,16,17.28,-1.28,0,loss,2,"Consolidation, no additional dismissals",0
+1354951,2023,14.40,"Iftikhar Ahmed",-5.33,6,32,36,19.06,16.94,1,loss,1,"Scoring maintained, additional dismissals",0
+1354951,2023,15.10,"Omair Yousuf",-5.85,5,29,34,19.06,14.94,2,loss,1,"Scoring maintained, additional dismissals",0
+1354951,2023,16.50,"Mohammad Nawaz",-5.01,4,19,25,19.06,5.94,2,loss,1,"Scoring maintained, additional dismissals",0
+1354951,2023,16.60,"Umaid Asif",-6.09,3,18,26,16.16,9.84,1,loss,1,"Scoring maintained, additional dismissals",0
+1354952,2023,0.50,"Hassan Nawaz",-9.39,9,115,20,17.28,2.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354952,2023,3.30,"Sohaib Maqsood",-3.64,8,99,13,17.28,-4.28,1,loss,4,"Below expectation, additional dismissals",0
+1354952,2023,5.10,"AD Hales",-3.79,7,89,21,17.28,3.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354952,2023,8.50,"C Munro",-2.94,6,67,14,15.42,-1.42,0,loss,2,"Consolidation, no additional dismissals",0
+1354952,2023,12.60,"Shadab Khan",-3.74,5,42,11,15.42,-4.42,1,loss,4,"Below expectation, additional dismissals",0
+1354952,2023,14.60,"Rahmanullah Gurbaz",-6.40,4,30,15,19.06,-4.06,2,loss,4,"Below expectation, additional dismissals",0
+1354952,2023,15.10,"Asif Ali",-6.96,3,29,21,16.16,4.84,1,loss,1,"Scoring maintained, additional dismissals",0
+1354952,2023,15.30,"Hasan Ali",-8.17,2,27,31,16.16,14.84,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354953,2023,2.20,"Fakhar Zaman",-3.39,9,106,7,17.28,-10.28,1,loss,4,"Below expectation, additional dismissals",0
+1354953,2023,3.60,"Abdullah Shafique",-6.06,8,96,11,17.28,-6.28,1,loss,4,"Below expectation, additional dismissals",0
+1354953,2023,5.30,"Kamran Ghulam",-5.81,7,87,16,17.28,-1.28,0,loss,2,"Consolidation, no additional dismissals",0
+1354953,2023,8.50,"SW Billings",-6.39,6,68,8,15.42,-7.42,0,loss,2,"Consolidation, no additional dismissals",0
+1354953,2023,11.10,"D Wiese",-8.92,5,53,8,15.42,-7.42,2,loss,4,"Below expectation, additional dismissals",0
+1354953,2023,12.10,"S Dadswell",-10.25,4,47,8,15.42,-7.42,1,loss,4,"Below expectation, additional dismissals",0
+1354953,2023,12.60,"Hussain Talat",-11.88,3,42,5,11.54,-6.54,1,loss,4,"Below expectation, additional dismissals",0
+1354953,2023,15.50,"Dilbar Hussain",-20.60,2,25,20,16.16,3.84,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354954,2023,2.20,"Mirza Baig",-1.83,9,106,4,17.28,-13.28,2,loss,4,"Below expectation, additional dismissals",0
+1354954,2023,2.40,"Abdullah Shafique",-2.79,8,104,12,17.28,-5.28,1,loss,4,"Below expectation, additional dismissals",0
+1354954,2023,3.50,"Fakhar Zaman",-3.82,7,97,13,17.28,-4.28,1,loss,4,"Below expectation, additional dismissals",0
+1354954,2023,4.70,"Shaheen Shah Afridi",-2.98,6,91,6,11.08,-5.08,0,loss,2,"Consolidation, no additional dismissals",0
+1354954,2023,9.10,"Hussain Talat",-6.61,5,65,9,15.42,-6.42,2,loss,4,"Below expectation, additional dismissals",0
+1354954,2023,9.50,"Sikandar Raza",-7.24,4,61,8,15.42,-7.42,2,loss,4,"Below expectation, additional dismissals",0
+1354954,2023,10.50,"SW Billings",-7.70,3,55,16,11.54,4.46,1,loss,1,"Scoring maintained, additional dismissals",0
+1354954,2023,11.20,"Rashid Khan",-8.40,2,52,26,11.54,14.46,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354955,2023,1.20,"Rahmanullah Gurbaz",0.59,9,112,10,17.28,-7.28,0,loss,2,"Consolidation, no additional dismissals",0
+1354955,2023,14.10,"Sohaib Maqsood",-0.56,8,35,9,19.94,-10.94,2,loss,4,"Below expectation, additional dismissals",0
+1354955,2023,15.40,"Azam Khan",-3.28,7,26,15,19.94,-4.94,2,loss,4,"Below expectation, additional dismissals",0
+1354955,2023,16.10,"AD Hales",-3.79,6,23,17,19.06,-2.06,1,loss,4,"Below expectation, additional dismissals",0
+1354955,2023,16.40,"Faheem Ashraf",-4.08,5,20,13,19.06,-6.06,1,loss,4,"Below expectation, additional dismissals",0
+1354956,2023,1.50,"Fakhar Zaman",-1.06,9,109,18,17.28,0.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1354956,2023,4.10,"Ahsan Hafeez",0.66,8,95,13,17.28,-4.28,0,win,2,"Consolidation, no additional dismissals",1
+1354956,2023,8.20,"Abdullah Shafique",-0.55,7,70,14,16.62,-2.62,0,win,2,"Consolidation, no additional dismissals",1
+1354956,2023,12.60,"Mirza Baig",1.58,6,42,15,15.42,-0.42,0,win,2,"Consolidation, no additional dismissals",1
+1354956,2023,16.20,"SW Billings",2.57,5,23,17,19.06,-2.06,1,win,4,"Below expectation, additional dismissals",1
+1354957,2023,3.30,"Usman Khan",2.01,9,99,20,17.28,2.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354957,2023,10.30,"RR Rossouw",-0.11,8,57,17,16.62,0.38,0,loss,3,"Scoring maintained, no additional dismissals",0
+1354957,2023,12.40,"Mohammad Rizwan",-1.14,7,44,14,16.62,-2.62,0,loss,2,"Consolidation, no additional dismissals",0
+1354957,2023,15.30,"KA Pollard",-2.80,6,27,19,19.06,-0.06,1,loss,4,"Below expectation, additional dismissals",0
+1354957,2023,17.10,"TH David",-5.15,5,17,30,24.53,5.47,2,loss,1,"Scoring maintained, additional dismissals",0
+1354957,2023,17.50,"Anwar Ali",-6.84,4,13,31,24.53,6.47,1,loss,1,"Scoring maintained, additional dismissals",0
+1354957,2023,17.60,"Usama Mir",-8.28,3,12,33,19.34,13.66,1,loss,1,"Scoring maintained, additional dismissals",0
+1416472,2024,4.80,"C Munro",-2.13,9,90,19,17.28,1.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1416472,2024,7.20,"AD Hales",-2.13,8,76,22,16.62,5.38,0,win,3,"Scoring maintained, no additional dismissals",1
+1416473,2024,8.40,"Saim Ayub",0.26,9,68,18,16.62,1.38,1,loss,1,"Scoring maintained, additional dismissals",0
+1416473,2024,10.30,"Mohammad Haris",0.21,8,58,10,16.62,-6.62,0,loss,2,"Consolidation, no additional dismissals",0
+1416473,2024,15.20,"Babar Azam",-2.72,7,29,15,19.94,-4.94,1,loss,4,"Below expectation, additional dismissals",0
+1416473,2024,15.50,"T Kohler-Cadmore",-3.58,6,26,22,19.06,2.94,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416474,2024,2.20,"JM Vince",-5.67,9,106,9,17.28,-8.28,1,loss,4,"Below expectation, additional dismissals",0
+1416474,2024,2.30,"Saad Baig",-6.06,8,105,10,17.28,-7.28,0,loss,2,"Consolidation, no additional dismissals",0
+1416474,2024,8.60,"Shan Masood",-4.38,7,66,9,16.62,-7.62,0,loss,2,"Consolidation, no additional dismissals",0
+1416474,2024,13.20,"Shoaib Malik",-5.62,6,40,2,15.42,-13.42,3,loss,4,"Below expectation, additional dismissals",0
+1416474,2024,13.40,"Mohammad Nawaz",-6.26,5,38,1,15.42,-14.42,2,loss,4,"Below expectation, additional dismissals",0
+1416474,2024,14.30,"DR Sams",-8.48,4,33,7,19.06,-12.06,1,loss,4,"Below expectation, additional dismissals",0
+1416474,2024,14.50,"Hasan Ali",-9.64,3,31,12,16.16,-4.16,0,loss,2,"Consolidation, no additional dismissals",0
+1416474,2024,16.60,"Mir Hamza",-17.68,2,18,14,16.16,-2.16,0,loss,2,"Consolidation, no additional dismissals",0
+1416475,2024,6.60,"Saud Shakeel",1.06,9,79,20,16.62,3.38,1,win,1,"Scoring maintained, additional dismissals",1
+1416475,2024,7.30,"JJ Roy",0.66,8,76,19,16.62,2.38,0,win,3,"Scoring maintained, no additional dismissals",1
+1416475,2024,10.30,"RR Rossouw",0.46,7,57,26,16.62,9.38,0,win,3,"Scoring maintained, no additional dismissals",1
+1416475,2024,13.10,"Sarfraz Ahmed",1.38,6,41,18,15.42,2.58,0,win,3,"Scoring maintained, no additional dismissals",1
+1416475,2024,16.30,"SE Rutherford",3.08,5,21,17,19.06,-2.06,0,win,2,"Consolidation, no additional dismissals",1
+1416476,2024,0.50,"DJ Malan",1.81,9,116,14,17.28,-3.28,0,win,2,"Consolidation, no additional dismissals",1
+1416476,2024,10.10,"Mohammad Rizwan",0.65,8,59,9,16.62,-7.62,0,win,2,"Consolidation, no additional dismissals",1
+1416476,2024,13.20,"Yasir Khan",-0.15,7,40,6,16.62,-10.62,0,win,2,"Consolidation, no additional dismissals",1
+1416476,2024,17.30,"RR Hendricks",-0.86,6,15,18,24.53,-6.53,1,win,4,"Below expectation, additional dismissals",1
+1416477,2024,2.20,"Shan Masood",0.93,9,106,20,17.28,2.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1416477,2024,4.30,"Muhammad Akhlaq",1.47,8,93,8,17.28,-9.28,0,win,2,"Consolidation, no additional dismissals",1
+1416477,2024,12.10,"Shoaib Malik",-0.69,7,47,23,16.62,6.38,0,win,3,"Scoring maintained, no additional dismissals",1
+1416478,2024,1.20,"DJ Malan",-7.95,9,113,18,17.28,0.72,1,win,1,"Scoring maintained, additional dismissals",1
+1416478,2024,2.50,"RR Hendricks",-3.56,8,103,12,17.28,-5.28,0,win,2,"Consolidation, no additional dismissals",1
+1416478,2024,7.70,"Yasir Khan",-2.88,7,72,19,16.62,2.38,0,win,3,"Scoring maintained, no additional dismissals",1
+1416478,2024,16.40,"Mohammad Rizwan",-3.38,6,21,26,19.06,6.94,1,win,1,"Scoring maintained, additional dismissals",1
+1416479,2024,2.10,"Saud Shakeel",1.01,9,107,28,17.28,10.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1416479,2024,5.10,"Khawaja Nafay",3.41,8,89,5,17.28,-12.28,2,win,4,"Below expectation, additional dismissals",1
+1416479,2024,6.10,"JJ Roy",1.91,7,83,9,16.62,-7.62,1,win,4,"Below expectation, additional dismissals",1
+1416479,2024,7.10,"Sarfraz Ahmed",0.91,6,77,19,15.42,3.58,0,win,3,"Scoring maintained, no additional dismissals",1
+1416479,2024,15.70,"SE Rutherford",1.50,5,24,18,19.06,-1.06,2,win,4,"Below expectation, additional dismissals",1
+1416480,2024,2.30,"Mohammad Rizwan",-7.09,9,105,18,17.28,0.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416480,2024,8.20,"Yasir Khan",-4.73,8,70,18,16.62,1.38,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416480,2024,14.40,"DJ Malan",-2.14,7,33,16,19.94,-3.94,2,loss,4,"Below expectation, additional dismissals",0
+1416480,2024,15.60,"RR Hendricks",-4.09,6,25,25,19.06,5.94,3,loss,1,"Scoring maintained, additional dismissals",0
+1416480,2024,16.20,"Khushdil Shah",-5.01,5,22,24,19.06,4.94,3,loss,1,"Scoring maintained, additional dismissals",0
+1416480,2024,16.50,"Usama Mir",-2.82,4,19,14,19.06,-5.06,2,loss,4,"Below expectation, additional dismissals",0
+1416480,2024,16.60,"DJ Willey",-3.53,3,18,14,16.16,-2.16,1,loss,4,"Below expectation, additional dismissals",0
+1416481,2024,2.50,"Shan Masood",-2.44,9,103,13,17.28,-4.28,2,win,4,"Below expectation, additional dismissals",1
+1416481,2024,3.40,"JM Vince",-1.76,8,98,13,17.28,-4.28,1,win,4,"Below expectation, additional dismissals",1
+1416481,2024,4.10,"Muhammad Akhlaq",-2.93,7,95,21,17.28,3.72,1,win,1,"Scoring maintained, additional dismissals",1
+1416481,2024,5.60,"Mohammad Nawaz",-2.10,6,84,16,11.08,4.92,0,win,3,"Scoring maintained, no additional dismissals",1
+1416481,2024,15.50,"KA Pollard",-0.10,5,25,17,19.06,-2.06,1,win,4,"Below expectation, additional dismissals",1
+1416481,2024,16.40,"Shoaib Malik",-1.32,4,20,17,19.06,-2.06,1,win,4,"Below expectation, additional dismissals",1
+1416482,2024,2.50,"JJ Roy",-3.96,9,103,16,17.28,-1.28,0,loss,2,"Consolidation, no additional dismissals",0
+1416482,2024,5.40,"Saud Shakeel",-2.29,8,86,26,17.28,8.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416482,2024,11.60,"RR Rossouw",-0.95,7,48,19,16.62,2.38,1,loss,1,"Scoring maintained, additional dismissals",0
+1416482,2024,12.40,"Sajjad Ali",-1.64,6,44,18,15.42,2.58,1,loss,1,"Scoring maintained, additional dismissals",0
+1416482,2024,14.30,"Khawaja Nafay",-1.81,5,33,10,19.06,-9.06,1,loss,4,"Below expectation, additional dismissals",0
+1416482,2024,16.30,"SE Rutherford",-5.31,4,21,18,19.06,-1.06,2,loss,4,"Below expectation, additional dismissals",0
+1416482,2024,16.60,"Mohammad Wasim",-7.00,3,18,22,16.16,5.84,1,loss,1,"Scoring maintained, additional dismissals",0
+1416483,2024,2.20,"Sahibzada Farhan",-3.08,9,107,20,17.28,2.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416483,2024,4.40,"Fakhar Zaman",-3.21,8,92,21,17.28,3.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416483,2024,12.30,"SD Hope",-5.01,7,45,23,16.62,6.38,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416483,2024,16.60,"Ahsan Hafeez",-5.42,6,19,28,19.06,8.94,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416484,2024,4.20,"JM Cox",-3.47,9,94,16,17.28,-1.28,0,loss,2,"Consolidation, no additional dismissals",0
+1416484,2024,6.60,"Shadab Khan",-4.55,8,78,13,16.62,-3.62,0,loss,2,"Consolidation, no additional dismissals",0
+1416484,2024,9.30,"Agha Salman",-4.61,7,63,23,16.62,6.38,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416484,2024,17.60,"Azam Khan",-0.44,6,12,12,24.53,-12.53,5,loss,4,"Below expectation, additional dismissals",0
+1416485,2024,5.30,"Fakhar Zaman",-1.28,9,87,7,17.28,-10.28,1,loss,4,"Below expectation, additional dismissals",0
+1416485,2024,6.30,"Sahibzada Farhan",-3.16,8,81,16,16.62,-0.62,0,loss,2,"Consolidation, no additional dismissals",0
+1416485,2024,9.50,"Kamran Ghulam",-3.34,7,61,23,16.62,6.38,1,loss,1,"Scoring maintained, additional dismissals",0
+1416485,2024,11.10,"Sikandar Raza",-2.65,6,53,16,15.42,0.58,1,loss,1,"Scoring maintained, additional dismissals",0
+1416485,2024,12.40,"Shaheen Shah Afridi",-3.48,5,44,12,15.42,-3.42,2,loss,4,"Below expectation, additional dismissals",0
+1416485,2024,14.20,"HE van der Dussen",-5.68,4,34,21,19.06,1.94,3,loss,1,"Scoring maintained, additional dismissals",0
+1416485,2024,14.40,"GF Linde",-6.56,3,32,22,16.16,5.84,2,loss,1,"Scoring maintained, additional dismissals",0
+1416485,2024,14.50,"Jahandad Khan",-7.16,2,31,22,16.16,5.84,1,loss,1,"Scoring maintained, additional dismissals",0
+1416486,2024,11.30,"AD Hales",2.57,9,51,19,16.62,2.38,0,win,3,"Scoring maintained, no additional dismissals",1
+1416486,2024,14.50,"C Munro",3.88,8,31,11,19.94,-8.94,1,win,4,"Below expectation, additional dismissals",1
+1416486,2024,15.10,"Imad Wasim",3.57,7,29,9,19.94,-10.94,0,win,2,"Consolidation, no additional dismissals",1
+1416487,2024,5.60,"Saud Shakeel",1.71,9,84,12,17.28,-5.28,0,win,2,"Consolidation, no additional dismissals",1
+1416487,2024,8.20,"Khawaja Nafay",0.17,8,70,13,16.62,-3.62,1,win,4,"Below expectation, additional dismissals",1
+1416487,2024,9.40,"Sarfraz Ahmed",-1.05,7,62,14,16.62,-2.62,0,win,2,"Consolidation, no additional dismissals",1
+1416487,2024,11.50,"JJ Roy",-1.91,6,49,10,15.42,-5.42,1,win,4,"Below expectation, additional dismissals",1
+1416487,2024,12.10,"RR Rossouw",-2.51,5,47,11,15.42,-4.42,0,win,2,"Consolidation, no additional dismissals",1
+1416490,2024,1.30,"TL Seifert",-5.95,9,111,23,17.28,5.72,1,loss,1,"Scoring maintained, additional dismissals",0
+1416490,2024,3.20,"JM Vince",-1.32,8,100,20,17.28,2.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416490,2024,8.60,"Shan Masood",-2.12,7,66,12,16.62,-4.62,0,loss,2,"Consolidation, no additional dismissals",0
+1416490,2024,11.30,"Shoaib Malik",-4.14,6,51,16,15.42,0.58,1,loss,1,"Scoring maintained, additional dismissals",0
+1416490,2024,12.60,"JL du Plooy",-5.38,5,42,20,15.42,4.58,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416490,2024,16.20,"Irfan Khan",-10.41,4,22,23,19.06,3.94,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416491,2024,0.40,"Babar Azam",-8.64,9,116,2,17.28,-15.28,1,loss,4,"Below expectation, additional dismissals",0
+1416491,2024,0.60,"Saim Ayub",-9.32,8,114,2,17.28,-15.28,0,loss,2,"Consolidation, no additional dismissals",0
+1416491,2024,3.10,"Mohammad Haris",-10.57,7,101,15,17.28,-2.28,1,loss,4,"Below expectation, additional dismissals",0
+1416491,2024,5.10,"T Kohler-Cadmore",-8.59,6,89,17,11.08,5.92,1,loss,1,"Scoring maintained, additional dismissals",0
+1416491,2024,5.40,"R Powell",-9.31,5,86,19,11.08,7.92,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416491,2024,15.70,"PI Walter",-10.19,4,24,27,19.06,7.94,2,loss,1,"Scoring maintained, additional dismissals",0
+1416491,2024,17.50,"Aamer Jamal",-12.25,3,13,14,19.34,-5.34,2,loss,4,"Below expectation, additional dismissals",0
+1416491,2024,17.60,"Mohammad Zeeshan",-14.06,2,12,15,19.34,-4.34,1,loss,4,"Below expectation, additional dismissals",0
+1416492,2024,4.40,"RR Hendricks",-3.59,9,92,12,17.28,-5.28,0,loss,2,"Consolidation, no additional dismissals",0
+1416492,2024,7.10,"Mohammad Rizwan",-4.88,8,77,9,16.62,-7.62,0,loss,2,"Consolidation, no additional dismissals",0
+1416492,2024,11.30,"DJ Malan",-6.14,7,52,21,16.62,4.38,1,loss,1,"Scoring maintained, additional dismissals",0
+1416492,2024,11.70,"Tayyab Tahir",-6.67,6,48,21,15.42,5.58,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416492,2024,15.20,"Khushdil Shah",-8.99,5,28,29,19.06,9.94,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416493,2024,1.50,"Shan Masood",1.26,9,109,20,17.28,2.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1416493,2024,8.20,"JM Vince",2.76,8,70,6,16.62,-10.62,0,win,2,"Consolidation, no additional dismissals",1
+1416494,2024,0.50,"AD Hales",2.77,9,115,7,17.28,-10.28,1,loss,4,"Below expectation, additional dismissals",0
+1416494,2024,1.60,"Agha Salman",-1.28,8,108,7,17.28,-10.28,0,loss,2,"Consolidation, no additional dismissals",0
+1416494,2024,4.40,"Shadab Khan",-3.64,7,92,13,17.28,-4.28,2,loss,4,"Below expectation, additional dismissals",0
+1416494,2024,5.40,"C Munro",-3.49,6,86,9,11.08,-2.08,2,loss,4,"Below expectation, additional dismissals",0
+1416494,2024,5.60,"Imad Wasim",-3.07,5,84,6,11.08,-5.08,1,loss,4,"Below expectation, additional dismissals",0
+1416494,2024,6.50,"JM Cox",-3.93,4,79,12,15.42,-3.42,0,loss,2,"Consolidation, no additional dismissals",0
+1416494,2024,10.50,"Azam Khan",-3.08,3,55,16,11.54,4.46,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416494,2024,15.60,"Naseem Shah",-4.81,2,24,14,16.16,-2.16,1,loss,4,"Below expectation, additional dismissals",0
+1416494,2024,16.70,"Hunain Shah",-5.70,1,19,23,16.16,6.84,1,loss,1,"Scoring maintained, additional dismissals",0
+1416495,2024,2.80,"C Munro",2.09,9,102,11,17.28,-6.28,1,win,4,"Below expectation, additional dismissals",1
+1416495,2024,4.50,"AD Hales",0.69,8,91,17,17.28,-0.28,0,win,2,"Consolidation, no additional dismissals",1
+1416495,2024,12.10,"Agha Salman",1.08,7,47,14,16.62,-2.62,0,win,2,"Consolidation, no additional dismissals",1
+1416495,2024,14.20,"Azam Khan",0.68,6,34,18,19.06,-1.06,1,win,4,"Below expectation, additional dismissals",1
+1416495,2024,15.10,"Shadab Khan",0.13,5,29,19,19.06,-0.06,0,win,2,"Consolidation, no additional dismissals",1
+1416496,2024,4.30,"Saud Shakeel",0.48,9,93,12,17.28,-5.28,1,loss,4,"Below expectation, additional dismissals",0
+1416496,2024,5.40,"JJ Roy",-0.29,8,87,8,17.28,-9.28,1,loss,4,"Below expectation, additional dismissals",0
+1416496,2024,7.20,"RR Rossouw",-2.64,7,76,12,16.62,-4.62,1,loss,4,"Below expectation, additional dismissals",0
+1416496,2024,7.50,"Khawaja Nafay",-3.39,6,73,14,15.42,-1.42,0,loss,2,"Consolidation, no additional dismissals",0
+1416496,2024,10.40,"LJ Evans",-5.83,5,56,12,15.42,-3.42,0,loss,2,"Consolidation, no additional dismissals",0
+1416496,2024,13.60,"AJ Hosein",-9.74,4,36,16,15.42,0.58,1,loss,1,"Scoring maintained, additional dismissals",0
+1416496,2024,14.20,"Omair Yousuf",-10.88,3,34,17,16.16,0.84,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416497,2024,6.40,"JM Vince",-0.08,9,80,15,16.62,-1.62,0,win,2,"Consolidation, no additional dismissals",1
+1416497,2024,11.40,"Shan Masood",-0.68,8,51,11,16.62,-5.62,1,win,4,"Below expectation, additional dismissals",1
+1416497,2024,12.70,"KA Pollard",-1.91,7,42,15,16.62,-1.62,1,win,4,"Below expectation, additional dismissals",1
+1416497,2024,14.20,"TL Seifert",-3.59,6,34,25,19.06,5.94,0,win,3,"Scoring maintained, no additional dismissals",1
+1416498,2024,0.20,"AD Hales",-8.59,9,118,16,17.28,-1.28,1,win,4,"Below expectation, additional dismissals",1
+1416498,2024,1.40,"Agha Salman",-9.87,8,110,19,17.28,1.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1416498,2024,12.20,"Shadab Khan",0.80,7,46,13,16.62,-3.62,2,win,4,"Below expectation, additional dismissals",1
+1416498,2024,12.40,"Azam Khan",0.85,6,44,14,15.42,-1.42,1,win,4,"Below expectation, additional dismissals",1
+1416498,2024,13.60,"C Munro",-0.79,5,36,24,15.42,8.58,0,win,3,"Scoring maintained, no additional dismissals",1
+1416498,2024,16.10,"Haider Ali",-1.32,4,23,23,19.06,3.94,0,win,3,"Scoring maintained, no additional dismissals",1
+1416499,2024,5.20,"JJ Roy",-1.42,9,88,18,17.28,0.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1416499,2024,8.60,"RR Rossouw",-1.85,8,66,12,16.62,-4.62,0,win,2,"Consolidation, no additional dismissals",1
+1416499,2024,17.60,"Khawaja Nafay",-6.68,7,13,27,23.63,3.37,1,win,1,"Scoring maintained, additional dismissals",1
+1416500,2024,8.50,"JM Vince",-0.88,9,67,8,16.62,-8.62,2,loss,4,"Below expectation, additional dismissals",0
+1416500,2024,9.20,"Shan Masood",-1.42,8,64,8,16.62,-8.62,1,loss,4,"Below expectation, additional dismissals",0
+1416500,2024,10.30,"TL Seifert",-1.94,7,57,12,16.62,-4.62,0,loss,2,"Consolidation, no additional dismissals",0
+1416500,2024,17.20,"Shoaib Malik",-4.88,6,16,18,24.53,-6.53,1,loss,4,"Below expectation, additional dismissals",0
+1416501,2024,2.20,"JJ Roy",-1.80,9,106,11,17.28,-6.28,1,loss,4,"Below expectation, additional dismissals",0
+1416501,2024,2.60,"Saud Shakeel",-2.71,8,102,15,17.28,-2.28,1,loss,4,"Below expectation, additional dismissals",0
+1416501,2024,4.60,"RR Rossouw",-2.80,7,90,15,17.28,-2.28,1,loss,4,"Below expectation, additional dismissals",0
+1416501,2024,6.20,"LJ Evans",-2.43,6,83,18,15.42,2.58,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416501,2024,10.10,"Khawaja Nafay",-4.31,5,59,18,15.42,2.58,2,loss,1,"Scoring maintained, additional dismissals",0
+1416501,2024,11.50,"Omair Yousuf",-3.94,4,49,8,15.42,-7.42,2,loss,4,"Below expectation, additional dismissals",0
+1416501,2024,12.10,"AJ Hosein",-4.65,3,47,8,11.54,-3.54,1,loss,4,"Below expectation, additional dismissals",0
+1416501,2024,13.60,"Mohammad Amir",-6.95,2,37,7,11.54,-4.54,2,loss,4,"Below expectation, additional dismissals",0
+1416502,2024,7.40,"Mohammad Rizwan",0.99,9,74,14,16.62,-2.62,0,win,2,"Consolidation, no additional dismissals",1
+1416502,2024,10.50,"Yasir Khan",0.88,8,55,12,16.62,-4.62,0,win,2,"Consolidation, no additional dismissals",1
+1416502,2024,16.10,"J Charles",0.06,7,23,26,19.94,6.06,0,win,3,"Scoring maintained, no additional dismissals",1
+1416503,2024,0.60,"Saud Shakeel",-8.16,9,114,10,17.28,-7.28,2,loss,4,"Below expectation, additional dismissals",0
+1416503,2024,1.20,"JJ Roy",-8.57,8,112,10,17.28,-7.28,1,loss,4,"Below expectation, additional dismissals",0
+1416503,2024,2.30,"RR Rossouw",-5.43,7,105,6,17.28,-11.28,2,loss,4,"Below expectation, additional dismissals",0
+1416503,2024,4.20,"Khawaja Nafay",-6.46,6,94,12,11.08,0.92,1,loss,1,"Scoring maintained, additional dismissals",0
+1416503,2024,4.30,"LJ Evans",-6.70,5,93,12,11.08,0.92,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416503,2024,10.10,"AJ Hosein",-4.19,4,59,12,15.42,-3.42,0,loss,2,"Consolidation, no additional dismissals",0
+1416503,2024,13.20,"Mohammad Wasim",-7.12,3,40,21,11.54,9.46,0,loss,3,"Scoring maintained, no additional dismissals",0
+1416503,2024,16.40,"Mohammad Amir",-7.14,2,20,9,16.16,-7.16,2,loss,4,"Below expectation, additional dismissals",0
+1416504,2024,0.90,"AD Hales",-3.47,9,114,14,17.28,-3.28,1,win,4,"Below expectation, additional dismissals",1
+1416504,2024,2.50,"Agha Salman",-2.61,8,103,19,17.28,1.72,1,win,1,"Scoring maintained, additional dismissals",1
+1416504,2024,3.30,"Shadab Khan",-4.00,7,99,28,17.28,10.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1416504,2024,5.60,"MJ Guptill",-1.38,6,84,19,11.08,7.92,0,win,3,"Scoring maintained, no additional dismissals",1
+1416504,2024,10.60,"Azam Khan",-2.29,5,54,18,15.42,2.58,0,win,3,"Scoring maintained, no additional dismissals",1
+1416505,2024,3.10,"C Munro",0.25,9,101,14,17.28,-3.28,0,win,2,"Consolidation, no additional dismissals",1
+1416505,2024,5.60,"Agha Salman",-0.47,8,84,9,17.28,-8.28,0,win,2,"Consolidation, no additional dismissals",1
+1416505,2024,8.10,"Shadab Khan",-2.14,7,71,7,16.62,-9.62,0,win,2,"Consolidation, no additional dismissals",1
+1416505,2024,12.50,"MJ Guptill",-0.14,6,43,13,15.42,-2.42,0,win,2,"Consolidation, no additional dismissals",1
+1416505,2024,15.40,"Azam Khan",-0.86,5,27,12,19.06,-7.06,2,win,4,"Below expectation, additional dismissals",1
+1416505,2024,16.20,"Haider Ali",-0.89,4,22,21,19.06,1.94,1,win,1,"Scoring maintained, additional dismissals",1
+1416505,2024,17.10,"Faheem Ashraf",-3.43,3,17,24,19.34,4.66,0,win,3,"Scoring maintained, no additional dismissals",1
+1475238,2025,1.50,"AGS Gous",-2.91,9,109,11,17.28,-6.28,0,win,2,"Consolidation, no additional dismissals",1
+1475238,2025,8.20,"Sahibzada Farhan",0.96,8,70,9,16.62,-7.62,0,win,2,"Consolidation, no additional dismissals",1
+1475239,2025,0.60,"Babar Azam",-8.26,9,114,23,17.28,5.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475239,2025,3.20,"Mohammad Haris",-2.22,8,100,8,17.28,-9.28,1,loss,4,"Below expectation, additional dismissals",0
+1475239,2025,3.40,"T Kohler-Cadmore",-3.27,7,98,8,17.28,-9.28,0,loss,2,"Consolidation, no additional dismissals",0
+1475239,2025,10.60,"Hussain Talat",-4.95,6,55,24,15.42,8.58,4,loss,1,"Scoring maintained, additional dismissals",0
+1475239,2025,10.70,"M Bryant",-5.33,5,54,24,15.42,8.58,4,loss,1,"Scoring maintained, additional dismissals",0
+1475239,2025,11.50,"Saim Ayub",-5.26,4,49,19,15.42,3.58,3,loss,1,"Scoring maintained, additional dismissals",0
+1475239,2025,11.60,"AS Joseph",-5.67,3,48,19,11.54,7.46,2,loss,1,"Scoring maintained, additional dismissals",0
+1475239,2025,12.50,"Sufiyan Muqeem",-4.83,2,43,19,11.54,7.46,1,loss,1,"Scoring maintained, additional dismissals",0
+1475239,2025,12.60,"Mohammad Ali",-5.29,1,42,19,11.54,7.46,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475240,2025,3.20,"DA Warner",1.74,9,100,21,17.28,3.72,2,win,1,"Scoring maintained, additional dismissals",1
+1475240,2025,4.20,"TL Seifert",0.32,8,94,25,17.28,7.72,1,win,1,"Scoring maintained, additional dismissals",1
+1475240,2025,4.30,"Shan Masood",-0.25,7,93,25,17.28,7.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1475240,2025,6.50,"Arafat Minhas",-0.29,6,79,17,15.42,1.58,0,win,3,"Scoring maintained, no additional dismissals",1
+1475241,2025,0.50,"Saud Shakeel",-8.97,9,115,10,17.28,-7.28,2,loss,4,"Below expectation, additional dismissals",0
+1475241,2025,1.20,"Hassan Nawaz",-9.38,8,112,11,17.28,-6.28,1,loss,4,"Below expectation, additional dismissals",0
+1475241,2025,2.20,"FH Allen",-8.08,7,106,24,17.28,6.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475241,2025,5.20,"BKG Mendis",-1.19,6,88,19,11.08,7.92,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475241,2025,8.50,"RR Rossouw",-1.65,5,67,14,15.42,-1.42,0,loss,2,"Consolidation, no additional dismissals",0
+1475241,2025,11.30,"Shoaib Malik",-3.80,4,52,9,15.42,-6.42,3,loss,4,"Below expectation, additional dismissals",0
+1475241,2025,11.50,"AJ Hosein",-4.39,3,50,8,11.54,-3.54,2,loss,4,"Below expectation, additional dismissals",0
+1475241,2025,12.10,"Mohammad Amir",-5.42,2,47,8,11.54,-3.54,1,loss,4,"Below expectation, additional dismissals",0
+1475241,2025,12.40,"Abrar Ahmed",-5.45,1,44,6,11.54,-5.54,0,loss,2,"Consolidation, no additional dismissals",0
+1475242,2025,1.10,"Babar Azam",-9.31,9,113,17,17.28,-0.28,1,loss,4,"Below expectation, additional dismissals",0
+1475242,2025,2.20,"MJ Owen",-6.05,8,106,12,17.28,-5.28,1,loss,4,"Below expectation, additional dismissals",0
+1475242,2025,3.50,"Saim Ayub",-6.70,7,97,17,17.28,-0.28,0,loss,2,"Consolidation, no additional dismissals",0
+1475242,2025,8.10,"T Kohler-Cadmore",-6.76,6,71,21,15.42,5.58,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475242,2025,10.60,"Hussain Talat",-8.73,5,54,16,15.42,0.58,1,loss,1,"Scoring maintained, additional dismissals",0
+1475242,2025,12.60,"GF Linde",-11.00,4,43,19,15.42,3.58,1,loss,1,"Scoring maintained, additional dismissals",0
+1475242,2025,13.30,"AS Joseph",-12.70,3,39,21,11.54,9.46,1,loss,1,"Scoring maintained, additional dismissals",0
+1475242,2025,15.30,"Sufiyan Muqeem",-16.94,2,27,10,16.16,-6.16,1,loss,4,"Below expectation, additional dismissals",0
+1475243,2025,0.20,"DA Warner",-10.27,9,118,11,17.28,-6.28,1,loss,4,"Below expectation, additional dismissals",0
+1475243,2025,0.40,"JM Vince",-10.45,8,116,11,17.28,-6.28,0,loss,2,"Consolidation, no additional dismissals",0
+1475243,2025,6.20,"TL Seifert",-5.77,7,82,8,16.62,-8.62,2,loss,4,"Below expectation, additional dismissals",0
+1475243,2025,7.10,"Shan Masood",-5.95,6,77,2,15.42,-13.42,2,loss,4,"Below expectation, additional dismissals",0
+1475243,2025,7.50,"Irfan Khan",-6.95,5,73,4,15.42,-11.42,2,loss,4,"Below expectation, additional dismissals",0
+1475243,2025,8.50,"Arafat Minhas",-8.56,4,67,5,15.42,-10.42,1,loss,4,"Below expectation, additional dismissals",0
+1475243,2025,9.50,"Abbas Afridi",-9.87,3,61,12,11.54,0.46,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475243,2025,15.50,"Hasan Ali",-17.74,2,26,29,16.16,12.84,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475244,2025,0.50,"SD Hope",-6.83,9,115,21,17.28,3.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475244,2025,5.50,"Usman Khan",0.68,8,85,14,17.28,-3.28,0,loss,2,"Consolidation, no additional dismissals",0
+1475244,2025,9.50,"Kamran Ghulam",-1.56,7,61,13,16.62,-3.62,1,loss,4,"Below expectation, additional dismissals",0
+1475244,2025,10.40,"Mohammad Rizwan",-2.46,6,56,20,15.42,4.58,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475244,2025,12.70,"MG Bracewell",-2.63,5,42,17,15.42,1.58,1,loss,1,"Scoring maintained, additional dismissals",0
+1475244,2025,13.70,"DJ Willey",-4.31,4,36,18,15.42,2.58,1,loss,1,"Scoring maintained, additional dismissals",0
+1475244,2025,15.60,"CJ Jordan",-6.38,3,24,4,16.16,-12.16,2,loss,4,"Below expectation, additional dismissals",0
+1475244,2025,16.50,"Usama Mir",-6.90,2,20,5,16.16,-11.16,2,loss,4,"Below expectation, additional dismissals",0
+1475245,2025,0.60,"FH Allen",0.83,9,115,21,17.28,3.72,1,loss,1,"Scoring maintained, additional dismissals",0
+1475245,2025,1.10,"Hassan Nawaz",-1.16,8,113,23,17.28,5.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475245,2025,3.50,"BKG Mendis",0.09,7,97,3,17.28,-14.28,2,loss,4,"Below expectation, additional dismissals",0
+1475245,2025,4.40,"Khawaja Nafay",-1.03,6,93,4,11.08,-7.08,1,loss,4,"Below expectation, additional dismissals",0
+1475245,2025,5.50,"RR Rossouw",-3.47,5,85,8,11.08,-3.08,0,loss,2,"Consolidation, no additional dismissals",0
+1475245,2025,8.60,"Faheem Ashraf",-6.51,4,66,7,15.42,-8.42,0,loss,2,"Consolidation, no additional dismissals",0
+1475245,2025,11.50,"SA Abbott",-9.39,3,50,9,11.54,-2.54,0,loss,2,"Consolidation, no additional dismissals",0
+1475245,2025,16.60,"Mohammad Amir",-18.06,2,19,10,16.16,-6.16,1,loss,4,"Below expectation, additional dismissals",0
+1475246,2025,3.10,"Mohammad Rizwan",-3.41,9,101,22,17.28,4.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475246,2025,6.50,"SD Hope",-3.31,8,79,20,16.62,3.38,1,loss,1,"Scoring maintained, additional dismissals",0
+1475246,2025,7.40,"Kamran Ghulam",-3.68,7,74,15,16.62,-1.62,2,loss,4,"Below expectation, additional dismissals",0
+1475246,2025,9.10,"MG Bracewell",-4.13,6,65,8,15.42,-7.42,2,loss,4,"Below expectation, additional dismissals",0
+1475246,2025,9.20,"AJ Turner",-4.50,5,64,8,15.42,-7.42,2,loss,4,"Below expectation, additional dismissals",0
+1475246,2025,10.50,"Usman Khan",-6.74,4,55,5,15.42,-10.42,2,loss,4,"Below expectation, additional dismissals",0
+1475246,2025,11.20,"Iftikhar Ahmed",-7.57,3,52,7,11.54,-4.54,1,loss,4,"Below expectation, additional dismissals",0
+1475246,2025,12.40,"Usama Mir",-10.64,2,44,10,11.54,-1.54,0,loss,2,"Consolidation, no additional dismissals",0
+1475247,2025,4.10,"Sahibzada Farhan",2.16,9,95,15,17.28,-2.28,1,win,4,"Below expectation, additional dismissals",1
+1475247,2025,4.50,"C Munro",1.86,8,91,16,17.28,-1.28,0,win,2,"Consolidation, no additional dismissals",1
+1475247,2025,13.30,"Azam Khan",3.63,7,39,12,16.62,-4.62,0,win,2,"Consolidation, no additional dismissals",1
+1475248,2025,0.10,"TL Seifert",-7.46,9,119,15,17.28,-2.28,0,win,2,"Consolidation, no additional dismissals",1
+1475248,2025,2.60,"JM Vince",-0.80,8,103,17,17.28,-0.28,0,win,2,"Consolidation, no additional dismissals",1
+1475248,2025,5.30,"Saad Baig",0.33,7,87,14,17.28,-3.28,0,win,2,"Consolidation, no additional dismissals",1
+1475248,2025,10.30,"Irfan Khan",-1.94,6,57,19,15.42,3.58,0,win,3,"Scoring maintained, no additional dismissals",1
+1475248,2025,12.60,"Mohammad Nabi",-1.29,5,43,18,15.42,2.58,0,win,3,"Scoring maintained, no additional dismissals",1
+1475248,2025,16.30,"DA Warner",-1.08,4,21,16,19.06,-3.06,2,win,4,"Below expectation, additional dismissals",1
+1475249,2025,3.20,"Muhammad Naeem",-0.06,9,100,15,17.28,-2.28,1,loss,4,"Below expectation, additional dismissals",0
+1475249,2025,4.70,"Fakhar Zaman",-2.20,8,90,19,17.28,1.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475249,2025,8.40,"Abdullah Shafique",-2.90,7,68,24,16.62,7.38,1,loss,1,"Scoring maintained, additional dismissals",0
+1475249,2025,9.10,"DJ Mitchell",-3.62,6,65,24,15.42,8.58,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475249,2025,11.20,"Rishad Hossain",-3.83,5,52,21,15.42,5.58,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475249,2025,14.60,"SW Billings",-6.07,4,30,18,19.06,-1.06,1,loss,4,"Below expectation, additional dismissals",0
+1475249,2025,15.30,"Shaheen Shah Afridi",-7.30,3,27,16,16.16,-0.16,0,loss,2,"Consolidation, no additional dismissals",0
+1475250,2025,2.50,"Sahibzada Farhan",2.80,9,104,20,17.28,2.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1475250,2025,10.40,"C Munro",3.99,8,56,18,16.62,1.38,0,win,3,"Scoring maintained, no additional dismissals",1
+1475251,2025,0.30,"Saim Ayub",-2.56,9,117,10,17.28,-7.28,1,win,4,"Below expectation, additional dismissals",1
+1475251,2025,1.30,"T Kohler-Cadmore",-1.98,8,111,17,17.28,-0.28,0,win,2,"Consolidation, no additional dismissals",1
+1475251,2025,4.60,"Mohammad Haris",2.00,7,90,20,17.28,2.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1475252,2025,0.40,"DA Warner",-1.19,9,116,10,17.28,-7.28,0,loss,2,"Consolidation, no additional dismissals",0
+1475252,2025,8.40,"JM Vince",3.06,8,68,11,16.62,-5.62,0,loss,2,"Consolidation, no additional dismissals",0
+1475252,2025,11.50,"TL Seifert",1.74,7,49,3,16.62,-13.62,1,loss,4,"Below expectation, additional dismissals",0
+1475252,2025,13.30,"Shan Masood",-0.12,6,39,6,15.42,-9.42,2,loss,4,"Below expectation, additional dismissals",0
+1475252,2025,14.20,"Khushdil Shah",-1.35,5,34,10,19.06,-9.06,1,loss,4,"Below expectation, additional dismissals",0
+1475252,2025,15.20,"Mohammad Nabi",-2.14,4,28,13,19.06,-6.06,1,loss,4,"Below expectation, additional dismissals",0
+1475252,2025,16.30,"Abbas Afridi",-3.81,3,21,11,16.16,-5.16,1,loss,4,"Below expectation, additional dismissals",0
+1475252,2025,17.30,"Omair Yousuf",-4.63,2,15,12,19.34,-7.34,0,loss,2,"Consolidation, no additional dismissals",0
+1475253,2025,1.50,"Muhammad Naeem",-3.03,9,109,11,17.28,-6.28,0,win,2,"Consolidation, no additional dismissals",1
+1475253,2025,6.10,"Fakhar Zaman",-2.89,8,83,18,16.62,1.38,0,win,3,"Scoring maintained, no additional dismissals",1
+1475253,2025,11.20,"Abdullah Shafique",-2.33,7,52,23,16.62,6.38,1,win,1,"Scoring maintained, additional dismissals",1
+1475253,2025,11.60,"SW Billings",-3.11,6,49,24,15.42,8.58,0,win,3,"Scoring maintained, no additional dismissals",1
+1475254,2025,1.40,"Saim Ayub",1.36,9,110,13,17.28,-4.28,1,loss,4,"Below expectation, additional dismissals",0
+1475254,2025,2.10,"Babar Azam",0.83,8,107,11,17.28,-6.28,0,loss,2,"Consolidation, no additional dismissals",0
+1475254,2025,4.30,"T Kohler-Cadmore",-2.09,7,93,11,17.28,-6.28,0,loss,2,"Consolidation, no additional dismissals",0
+1475254,2025,7.10,"Mohammad Haris",-3.94,6,77,20,15.42,4.58,1,loss,1,"Scoring maintained, additional dismissals",0
+1475254,2025,7.50,"Abdul Samad",-3.65,5,75,19,15.42,3.58,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475254,2025,10.30,"MJ Owen",-2.61,4,57,14,15.42,-1.42,2,loss,4,"Below expectation, additional dismissals",0
+1475254,2025,10.40,"AS Joseph",-2.91,3,56,14,11.54,2.46,1,loss,1,"Scoring maintained, additional dismissals",0
+1475254,2025,11.60,"L Wood",-2.79,2,48,10,11.54,-1.54,0,loss,2,"Consolidation, no additional dismissals",0
+1475256,2025,2.30,"Sahibzada Farhan",-6.55,9,106,18,17.28,0.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475256,2025,9.30,"Agha Salman",-3.96,8,63,13,16.62,-3.62,2,loss,4,"Below expectation, additional dismissals",0
+1475256,2025,10.10,"Azam Khan",-3.95,7,59,12,16.62,-4.62,1,loss,4,"Below expectation, additional dismissals",0
+1475256,2025,11.20,"Haider Ali",-5.50,6,52,13,15.42,-2.42,2,loss,4,"Below expectation, additional dismissals",0
+1475256,2025,12.40,"AGS Gous",-6.24,5,44,4,15.42,-11.42,1,loss,4,"Below expectation, additional dismissals",0
+1475256,2025,12.50,"JO Holder",-6.69,4,43,4,15.42,-11.42,1,loss,4,"Below expectation, additional dismissals",0
+1475256,2025,14.50,"Imad Wasim",-12.46,3,31,13,16.16,-3.16,3,loss,4,"Below expectation, additional dismissals",0
+1475257,2025,1.20,"Mohammad Rizwan",-8.57,9,112,17,17.28,-0.28,1,loss,4,"Below expectation, additional dismissals",0
+1475257,2025,2.60,"Usman Khan",-4.21,8,102,18,17.28,0.72,1,loss,1,"Scoring maintained, additional dismissals",0
+1475257,2025,4.20,"Yasir Khan",-3.06,7,94,20,17.28,2.72,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475257,2025,7.20,"C Campher",-3.48,6,76,10,15.42,-5.42,0,loss,2,"Consolidation, no additional dismissals",0
+1475257,2025,10.20,"Iftikhar Ahmed",-5.99,5,58,10,15.42,-5.42,2,loss,4,"Below expectation, additional dismissals",0
+1475257,2025,11.30,"MG Bracewell",-6.73,4,51,5,15.42,-10.42,2,loss,4,"Below expectation, additional dismissals",0
+1475257,2025,11.40,"DJ Willey",-7.11,3,50,5,11.54,-6.54,2,loss,4,"Below expectation, additional dismissals",0
+1475257,2025,12.50,"Kamran Ghulam",-9.00,2,44,13,11.54,1.46,1,loss,1,"Scoring maintained, additional dismissals",0
+1475257,2025,13.40,"Usama Mir",-11.57,1,38,21,11.54,9.46,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475259,2025,0.20,"MJ Owen",10.98,9,118,13,17.28,-4.28,1,win,4,"Below expectation, additional dismissals",1
+1475259,2025,1.20,"Saim Ayub",1.93,8,112,9,17.28,-8.28,0,win,2,"Consolidation, no additional dismissals",1
+1475259,2025,5.50,"Mohammad Haris",-0.97,7,85,16,17.28,-1.28,0,win,2,"Consolidation, no additional dismissals",1
+1475260,2025,2.60,"Saud Shakeel",1.68,9,102,9,17.28,-8.28,1,win,4,"Below expectation, additional dismissals",1
+1475260,2025,3.30,"FH Allen",0.12,8,99,13,17.28,-4.28,0,win,2,"Consolidation, no additional dismissals",1
+1475260,2025,9.70,"RR Rossouw",0.47,7,61,10,16.62,-6.62,1,win,4,"Below expectation, additional dismissals",1
+1475260,2025,10.50,"MS Chapman",-0.32,6,55,18,15.42,2.58,0,win,3,"Scoring maintained, no additional dismissals",1
+1475260,2025,13.20,"Haseebullah Khan",-0.30,5,40,10,15.42,-5.42,1,win,4,"Below expectation, additional dismissals",1
+1475260,2025,14.40,"Faheem Ashraf",-0.64,4,33,7,19.06,-12.06,1,win,4,"Below expectation, additional dismissals",1
+1475260,2025,15.60,"KA Jamieson",-2.94,3,24,20,16.16,3.84,0,win,3,"Scoring maintained, no additional dismissals",1
+1475262,2025,0.50,"MJ Owen",4.33,9,115,13,17.28,-4.28,0,win,2,"Consolidation, no additional dismissals",1
+1475262,2025,6.40,"Babar Azam",4.65,8,80,11,16.62,-5.62,0,win,2,"Consolidation, no additional dismissals",1
+1475262,2025,8.60,"Saim Ayub",4.23,7,66,16,16.62,-0.62,0,win,2,"Consolidation, no additional dismissals",1
+1475263,2025,0.20,"KR Mayers",-10.37,9,118,15,17.28,-2.28,1,loss,4,"Below expectation, additional dismissals",0
+1475263,2025,0.50,"Sahibzada Farhan",-11.27,8,115,17,17.28,-0.28,0,loss,2,"Consolidation, no additional dismissals",0
+1475263,2025,2.70,"Agha Salman",-8.08,7,102,30,17.28,12.72,2,loss,1,"Scoring maintained, additional dismissals",0
+1475263,2025,3.60,"Muhammad Shahzad",-6.19,6,96,20,11.08,8.92,1,loss,1,"Scoring maintained, additional dismissals",0
+1475263,2025,4.40,"Mohammad Nawaz",-5.20,5,92,13,11.08,1.92,1,loss,1,"Scoring maintained, additional dismissals",0
+1475263,2025,6.20,"Haider Ali",-7.07,4,82,11,15.42,-4.42,1,loss,4,"Below expectation, additional dismissals",0
+1475263,2025,7.10,"Azam Khan",-7.96,3,77,11,11.54,-0.54,1,loss,4,"Below expectation, additional dismissals",0
+1475263,2025,8.60,"JO Holder",-10.26,2,66,15,11.54,3.46,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475263,2025,16.50,"BJ Dwarshuis",-37.22,1,19,25,16.16,8.84,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475264,2025,2.50,"Mohammad Haris",-1.53,9,103,13,17.28,-4.28,0,loss,2,"Consolidation, no additional dismissals",0
+1475264,2025,10.40,"Saim Ayub",-4.01,8,56,15,16.62,-1.62,0,loss,2,"Consolidation, no additional dismissals",0
+1475264,2025,16.10,"T Kohler-Cadmore",-7.55,7,23,17,19.94,-2.94,2,loss,4,"Below expectation, additional dismissals",0
+1475264,2025,17.20,"M Bryant",-12.23,6,16,25,24.53,0.47,1,loss,1,"Scoring maintained, additional dismissals",0
+1475264,2025,17.50,"Babar Azam",-14.60,5,13,26,24.53,1.47,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475265,2025,7.50,"Khawaja Nafay",0.87,9,73,12,16.62,-4.62,2,win,4,"Below expectation, additional dismissals",1
+1475265,2025,8.50,"Saud Shakeel",-0.23,8,67,24,16.62,7.38,1,win,1,"Scoring maintained, additional dismissals",1
+1475265,2025,9.30,"WIA Fernando",-0.27,7,63,27,16.62,10.38,0,win,3,"Scoring maintained, no additional dismissals",1
+1475265,2025,12.20,"LD Chandimal",0.28,6,46,10,15.42,-5.42,1,win,4,"Below expectation, additional dismissals",1
+1475265,2025,13.50,"Danish Aziz",-1.33,5,37,21,15.42,5.58,0,win,3,"Scoring maintained, no additional dismissals",1
+1475265,2025,17.10,"Faheem Ashraf",-0.27,4,17,16,24.53,-8.53,1,win,4,"Below expectation, additional dismissals",1
+1475265,2025,17.30,"Mohammad Wasim",-0.80,3,15,16,19.34,-3.34,0,win,2,"Consolidation, no additional dismissals",1
+1475267,2025,5.20,"TL Seifert",-2.86,9,88,15,17.28,-2.28,0,loss,2,"Consolidation, no additional dismissals",0
+1475267,2025,8.20,"JM Vince",-5.14,8,70,17,16.62,0.38,1,loss,1,"Scoring maintained, additional dismissals",0
+1475267,2025,9.20,"Saad Baig",-6.55,7,64,17,16.62,0.38,2,loss,1,"Scoring maintained, additional dismissals",0
+1475267,2025,10.60,"DA Warner",-7.35,6,55,12,15.42,-3.42,2,loss,4,"Below expectation, additional dismissals",0
+1475267,2025,11.10,"Khushdil Shah",-8.05,5,53,12,15.42,-3.42,1,loss,4,"Below expectation, additional dismissals",0
+1475267,2025,11.60,"Mohammad Nabi",-9.20,4,48,7,15.42,-8.42,2,loss,4,"Below expectation, additional dismissals",0
+1475267,2025,13.30,"Irfan Khan",-12.79,3,39,20,11.54,8.46,1,loss,1,"Scoring maintained, additional dismissals",0
+1475267,2025,13.40,"Hasan Ali",-13.45,2,38,24,11.54,12.46,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475268,2025,1.20,"AD Hales",-4.82,9,112,16,17.28,-1.28,0,loss,2,"Consolidation, no additional dismissals",0
+1475268,2025,8.50,"HE van der Dussen",-2.79,8,67,21,16.62,4.38,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475268,2025,10.70,"Sahibzada Farhan",-2.93,7,54,21,16.62,4.38,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475268,2025,13.30,"Shadab Khan",-4.04,6,39,22,15.42,6.58,1,loss,1,"Scoring maintained, additional dismissals",0
+1475268,2025,14.10,"JDS Neesham",-4.29,5,35,25,19.06,5.94,1,loss,1,"Scoring maintained, additional dismissals",0
+1475268,2025,15.50,"Imad Wasim",-4.93,4,25,20,19.06,0.94,2,loss,1,"Scoring maintained, additional dismissals",0
+1475268,2025,17.20,"Agha Salman",-6.06,3,16,10,19.34,-9.34,2,loss,4,"Below expectation, additional dismissals",0
+1475268,2025,17.30,"Naseem Shah",-7.20,2,15,10,19.34,-9.34,1,loss,4,"Below expectation, additional dismissals",0
+1475269,2025,4.30,"Muhammad Naeem",-0.28,9,93,20,17.28,2.72,0,win,3,"Scoring maintained, no additional dismissals",1
+1475269,2025,8.10,"Fakhar Zaman",-0.62,8,71,15,16.62,-1.62,0,win,2,"Consolidation, no additional dismissals",1
+1475269,2025,15.20,"Abdullah Shafique",3.23,7,28,18,19.94,-1.94,0,win,2,"Consolidation, no additional dismissals",1
+1475270,2025,0.60,"Muhammad Shahzad",-9.63,9,114,11,17.28,-6.28,1,loss,4,"Below expectation, additional dismissals",0
+1475270,2025,1.20,"Sahibzada Farhan",-8.46,8,112,9,17.28,-8.28,1,loss,4,"Below expectation, additional dismissals",0
+1475270,2025,3.20,"HE van der Dussen",-7.86,7,100,16,17.28,-1.28,0,loss,2,"Consolidation, no additional dismissals",0
+1475270,2025,5.50,"Imad Wasim",-6.34,6,85,22,11.08,10.92,0,loss,3,"Scoring maintained, no additional dismissals",0
+1475270,2025,9.50,"Agha Salman",-5.57,5,61,23,15.42,7.58,2,loss,1,"Scoring maintained, additional dismissals",0
+1475270,2025,11.20,"Shadab Khan",-5.51,4,52,17,15.42,1.58,2,loss,1,"Scoring maintained, additional dismissals",0
+1475270,2025,11.50,"JDS Neesham",-5.19,3,49,10,11.54,-1.54,1,loss,4,"Below expectation, additional dismissals",0
+1475270,2025,12.10,"Naseem Shah",-5.77,2,47,10,11.54,-1.54,1,loss,4,"Below expectation, additional dismissals",0
+1475271,2025,3.20,"Fakhar Zaman",1.92,9,100,11,17.28,-6.28,0,win,2,"Consolidation, no additional dismissals",1
+1475271,2025,8.40,"Muhammad Naeem",-0.51,8,68,18,16.62,1.38,0,win,3,"Scoring maintained, no additional dismissals",1
+1475271,2025,12.30,"Abdullah Shafique",-2.40,7,45,14,16.62,-2.62,0,win,2,"Consolidation, no additional dismissals",1
+1475271,2025,16.40,"PBB Rajapaksa",-8.40,6,20,34,19.06,14.94,0,win,3,"Scoring maintained, no additional dismissals",1
