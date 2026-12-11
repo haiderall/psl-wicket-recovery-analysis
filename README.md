@@ -9,15 +9,15 @@ The analysis covered 546 wicket events with complete 12-legal-ball recovery wind
 ---
 ## 🔑 Key Findings
 
-Wicket preservation was an important dimension of recovery:
+* Wicket preservation was an important dimension of recovery:
 
 Consolidation without additional dismissals produced a 42.0% observed win rate, only 2.7 percentage points below the highest-performing category. Maintaining scoring performance while losing additional wickets had a considerably lower observed win rate of 20.9%.
 
-Accounting for match circumstances changed the interpretation of these comparisons:
+* Accounting for match circumstances changed the interpretation of these comparisons:
 
 After controlling for starting chase pressure, wickets in hand and balls remaining, maintaining scoring while losing additional wickets showed no statistically significant difference in the odds of winning compared with consolidation without further dismissals (adjusted OR = 1.07, p = 0.875)
 
-Subsequent recovery was independently associated with chase outcomes:
+* Subsequent recovery was independently associated with chase outcomes:
 
 In the sustained-recovery model, a higher recovery gap over the second 12-ball window was positively associated with winning, while additional dismissals during that period were negatively associated with winning.
 
