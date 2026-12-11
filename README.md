@@ -5,6 +5,7 @@ Using ball-by-ball data from the 2023–2025 PSL seasons, I developed an event-l
 The analysis covered 546 wicket events with complete 12-legal-ball recovery windows and 446 events with complete 24-legal-ball windows. Four immediate recovery patterns were developed by combining scoring performance relative to an expected-scoring benchmark with whether additional dismissals occurred.
 
 Key Findings
+
 Wicket preservation was an important dimension of recovery:
 Consolidation without additional dismissals produced a 42.0% observed win rate, only 2.7 percentage points below the highest-performing category. Maintaining scoring performance while losing additional wickets had a considerably lower observed win rate of 20.9%.
 Accounting for match circumstances changed the interpretation of these comparisons:
@@ -13,6 +14,7 @@ Subsequent recovery was independently associated with chase outcomes:
 In the sustained-recovery model, a higher recovery gap over the second 12-ball window was positively associated with winning, while additional dismissals during that period were negatively associated with winning.
 
 Tools and Methods
+
 MySQL 8.0: Data cleaning, joins, CTEs, window functions, legal-ball sequencing, metric engineering and dataset validation.
 Stata: Descriptive statistics, correlation analysis, logistic regression, clustered standard errors and visualisation.
 Data: Cricsheet ball-by-ball records covering PSL seasons 2023–2025, supplemented with structured match metadata.
