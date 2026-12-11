@@ -24,7 +24,7 @@ In the sustained-recovery model, a higher recovery gap over the second 12-ball w
 ---
 # # ⚙️ Tools and Methods
 
-MySQL 8.0: Data cleaning, joins, CTEs, window functions, legal-ball sequencing, metric engineering and dataset validation.
+MySQL: Data cleaning, joins, CTEs, window functions, legal-ball sequencing, metric engineering and dataset validation.
 
 Stata: Descriptive statistics, correlation analysis, logistic regression, clustered standard errors and visualisation.
 
